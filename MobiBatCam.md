@@ -9,7 +9,7 @@ Recording is automatically performed each day according to sunset and sunrise ti
 
 ![BatBoxes](https://github.com/user-attachments/assets/2e332201-804f-4337-8214-80059482776c)
 
-When starting to reproduce the MotiBatCam system it is important to design the entire layout beginning with the solar panel. This design used a 3/4" marine plywood mounting board that is attached to the top of the pole using cantilevered brackets to provide some shade for the bat box on the south side. An easier side mount is also available when there is acceptable sun time. We chose a few degrees more than the local latitude for the solar panel angle. The solar panel and all parts are detailed in the Parts List at the end of this Wiki.
+In order to reproduce the MotiBatCam system it is important to design the entire layout beginning with the solar panel. This design used a 3/4" marine plywood mounting board that is attached to the top of the pole using cantilevered brackets to provide some shade for the bat box on the south side. An easier side mount is also available when there is acceptable sun time. We chose a few degrees more than the local latitude for the solar panel angle. The solar panel and all parts are detailed in the Parts List at the end of this Wiki.
 
 ![BatBox](https://github.com/user-attachments/assets/97b549e3-e4a1-4bd1-904a-b98bfae5bb7b)
 
@@ -68,11 +68,14 @@ The camera used for the first installation and shown in the pictures is the ELP-
 3. Software
 
 3.1 The complete software can be cloned directly from this site to the Raspberry PI. 
-3.2 Attach 12 v power to the WittyPi, plug in monitor/keyboard/mouse and press the start switch on the side of the WittyPi. This switch should always be used to safely power the Raspberry PI up and down. Connect to WiFi.
-3.3 Open a terminal and download the latest software wget https://www.uugear.com/repo/WittyPi4/install.sh 
+3.2 Before booting install a uSD drive with a formatted card. **** THIS IS IMPORTANT   *******
+3.3 Attach 12 v power to the WittyPi, plug in monitor/keyboard/mouse and press the start switch on the side of the WittyPi. This switch should always be used to safely power the Raspberry PI up and down. Connect to WiFi.
+3.4 Open a terminal and type ./kl   followed by ./kl followed by sudo killall fpsA   which may not be required but will be on subsequent boots.
+3.5 Download the latest software wget https://www.uugear.com/repo/WittyPi4/install.sh 
 3.4 Install the software sudo sh install.sh
 3.5 cd to the wittypi directory and type ./wittyPi.sh which runs the handler.
 3.6 Select 1 followed by 2 followed by 3  followed by 13 that will set up the onboard clock
-3.7 
+3.7 The uSD drive will not mount properly but it can be accessed directly from the /mnt/usb1 directory.
+3.8 Regardless, the system cannot write to that uSD until the /etc/fstab file has been updated to the installed drive. The fstab cloned from here has the ID for my uSD drive and for yours. Edit this downloaded fstab for your drive and replace the /etc/fstab.
 
 
