@@ -1,4 +1,7 @@
 Welcome to the Mobil-IR-Bat-Cam wiki!
+
+1.0 Hardware
+
 ![MotoBatCam](https://github.com/user-attachments/assets/f1ef9aff-2ca5-4bf6-8ae9-4f1d5c9e117e)
 
 The MotiBatCam system was an addon to an existing little brown bat colony consisting of a 4” x 6” pole 16’ tall with two attached “Bat Bunker” bat boxes from batmanagement.com.  The recording system consists of the solar panel, camera, IR lights, control box, battery box and connection wires.  
@@ -27,14 +30,22 @@ The waterproof battery box is mounted to the pole using a two foot threaded rod 
 
 ![controlBox](https://github.com/user-attachments/assets/316b12f6-63d5-432a-b242-b2bbec118657)
 
-The control box contains the switch plate, compute stack, battery charger and uSD drive. Everything except the uSD drive are mounted on a backing board which is attached to bolts welded to the back of the box. The three switches provide isolation for solar panel, battery and IR lights. Instead of a switch plate these switches could be mounted on the backing board. The compute stack is mounted to the backing board just below the switch plate. Under that is the Solar Charge Controller mounted to the backing plate. The solar charge controller is wired to the Solar Panel switch and the battery switch. Warning: The solar panel switch should never be on unless the battery switch is on.  The uSD drive is shown mounted on the left side of the control box.
+The Control Box contains the Switch Plate, Compute Stack, Solar Charge Controller and uSD Drive. Everything except the uSD Drive are mounted on a Backing Board which is attached to bolts welded to the back of the box. The three switches provide isolation for solar panel, battery and IR lights. Instead of a Switch Plate these switches could be mounted on the backing board. The Compute Stack is mounted to the Backing Board just below the Switch Plate. The Solar Charge Controller is mounted to the Backing Board under the Compute Stack . The Solar Charge Controller is wired to the solar panel switch and the battery switch. WARNING: The solar panel switch should never be on unless the battery switch is on. This protects the Solar Charge Controller from damage. The uSD drive is shown mounted on the left side of the control box. To provide control for the Raspberry Pi a USB dongle is installed for keyboard/mouse and the HDMI cable shown hanging out of the box will drive a monitor.
 
 ![computer](https://github.com/user-attachments/assets/5c674bc5-12a7-4e5e-957c-bef66737985e)
 
-The compute stack starts with a Raspberry PI 4b computer mounted to the backing board. Then the fan module (or hat) is mounted to the  Raspberry PI and the WittyPi power controller is mounted on the fan module. This version also showes a white control
+The compute stack starts with a Raspberry PI 4b computer mounted to the backing board. Then the fan module (or hat) switches are set to run in auto with led switches off. It is mounted to the  Raspberry PI header and the WittyPi power controller is mounted on the fan module header. This version also shows a white circuit board that is no longer needed. It's only function is to house the small LCA710 chip which is a solid state relay (SSR) for power to the IR Lights. Pin 1 is wired to GPIO23 through a 30 ohm resistor. The 40 pin header on the WittyPi is a pass through from the Raspberry Pi and its associated GPIO23 pin. Pins 2 and 5 are grounded. The load side of the LCA710 pins 4 an 6 go the IR Light switch. The LCA710 can handle up to 1.8 amps. Before powering the WittyPi, a CR2032 battery should be installed in the holder to provide backup power for the clock. 
 
 ![CPU_plain](https://github.com/user-attachments/assets/9a96e90c-2cf9-41c0-b2b4-61b1e6dbf2fe)
 
+This is a picture of another version of MotiBatCam only to show the 40 pin header on the WittyPi 
+
 ![MobiBatCam_Summer](https://github.com/user-attachments/assets/891f6441-fb02-429c-a6f9-baf1c4d92ded)
+
+This is a picture of the entire system operating in the Summer of 2025
+
+2.0 Software
+
+The complete software can be cloned directly from this site to the Raspberry PI. 
 
 
