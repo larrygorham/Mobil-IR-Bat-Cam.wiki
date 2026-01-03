@@ -1,6 +1,6 @@
 Welcome to the Mobil-IR-Bat-Cam wiki!
 
-1.0 Hardware
+1. Hardware
 
 ![MotoBatCam](https://github.com/user-attachments/assets/f1ef9aff-2ca5-4bf6-8ae9-4f1d5c9e117e)
 
@@ -44,7 +44,7 @@ This is a picture of another version of MotiBatCam only to show the 40 pin heade
 
 This is a picture of the entire system operating in the Summer of 2025
 
-2.0 Parts List (Approximate Cost)
+2. Parts List (Approximate Cost)
 
 Camera - ELP-USBGS5MP01-V100, Global Shutter IR (Amazon)  		        $167.00
 Waterproof capsule from SVPRO USB camera	(Amazon) 			40.00
@@ -63,10 +63,16 @@ Hardware, electrical wire,							150.00
 Tax, Shipping 									100.00
 Total										$1209.00
 
-The camera used for the first installation and shown in the pictures is the ELP-USBFHD06H-DL36 listed as SVPRO. It is run in low-res mode to improve the frame rate in low light. The IR lights did not provide enough light to run the camera at the prescribed 30 fps so the camera drops back to about 17 fps during darkness. This waterproof version is 40.00 USD on Amazon and using the public domain ThruTracker software bats were tracked successfully. The ELP-USBGS5MP01-V100 has a global shutter and always runs at 30 fps even at higher resolutions. The disadvantage is that it must be installed in the SVPRO waterproof capsule listed above after it's camera is removed.
+The camera used for the first installation and shown in the pictures is the ELP-USBFHD06H-DL36 listed as SVPRO. It is run in low-res mode to improve the frame rate in low light. The IR lights did not provide enough light to run the camera at the prescribed 30 fps so the camera drops back to about 17 fps during darkness. This waterproof version is 40.00 USD on Amazon and using the public domain ThruTracker software bats were tracked successfully. The ELP-USBGS5MP01-V100 has a global shutter and always runs at 30 fps even at higher resolutions. The disadvantage is that it is not waterproof and must be installed in the SVPRO waterproof capsule listed above after it's camera is removed. This is a bit tedious but with some care it will work out.
 
-2.0 Software
+3. Software
 
-The complete software can be cloned directly from this site to the Raspberry PI. 
+3.1 The complete software can be cloned directly from this site to the Raspberry PI. 
+3.2 Attach 12 v power to the WittyPi, plug in monitor/keyboard/mouse and press the start switch on the side of the WittyPi. This switch should always be used to safely power the Raspberry PI up and down. Connect to WiFi.
+3.3 Open a terminal and download the latest software wget https://www.uugear.com/repo/WittyPi4/install.sh 
+3.4 Install the software sudo sh install.sh
+3.5 cd to the wittypi directory and type ./wittyPi.sh which runs the handler.
+3.6 Select 1 followed by 2 followed by 3  followed by 13 that will set up the onboard clock
+3.7 
 
 
