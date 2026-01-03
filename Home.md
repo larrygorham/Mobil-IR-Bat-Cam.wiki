@@ -1,2 +1,10 @@
 Welcome to the Mobil-IR-Bat-Cam wiki!
+![MotoBatCam](https://github.com/user-attachments/assets/f1ef9aff-2ca5-4bf6-8ae9-4f1d5c9e117e)
 ![BatBoxes](https://github.com/user-attachments/assets/2e332201-804f-4337-8214-80059482776c)
+![BatBox](https://github.com/user-attachments/assets/97b549e3-e4a1-4bd1-904a-b98bfae5bb7b)
+![CameraLights](https://github.com/user-attachments/assets/bd10ad67-9371-44e2-a14f-f1d27a7e2deb)
+![Control_Box](https://github.com/user-attachments/assets/5540fdf6-178d-46ab-bdf3-3d53855352d5)
+![Battery_Box](https://github.com/user-attachments/assets/28f9f676-1fb6-489f-b9f6-a732d506f6c2)
+![controlBox](https://github.com/user-attachments/assets/316b12f6-63d5-432a-b242-b2bbec118657)
+![computer](https://github.com/user-attachments/assets/5c674bc5-12a7-4e5e-957c-bef66737985e)
+![CPU_plain](https://github.com/user-attachments/assets/9a96e90c-2cf9-41c0-b2b4-61b1e6dbf2fe)
