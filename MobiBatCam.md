@@ -14,13 +14,25 @@ This is an example of one bat box from batmanagement.com. There are other manufa
 
 ![CameraLights](https://github.com/user-attachments/assets/bd10ad67-9371-44e2-a14f-f1d27a7e2deb)
 
-Our camera and IR lights are mounted on this 2 x 4 support about 4 feet from the bat box entrance. This dimension must be part of the positioning and the camera lens specification. Our version uses the included 3.6mm lens with the IR lights and filter removed from the waterproof can. The frequency of the IR lights that come with the camera are visible to the bats so they had to go. The filter automatically flips back and forth around sunset so that had to go also. I also installed a 270 ohm resistor inside the can just touching the glass plate covering the lens. When the camera is energized this resistor heats the glass to prevent due from condensing on the front. This resistor might need to be adjusted depending on the expected humidity. Aluminum flashing was added between the camera/lights and the bat boxes to prevent predators from climbing the pole. This complete system is shown at the end.
+Our camera and IR lights are mounted on this 2 x 4 support about 4 feet from the bat box entrance. Also the camera/lights are high enough from the ground to be reasonably secure. This dimension must be part of the positioning and the camera lens specification. Our version uses the included 3.6mm lens with the IR lights and filter removed from the waterproof can. The frequency of the IR lights that come with the camera are visible to the bats so they had to go. The filter automatically flips back and forth around sunset so that had to go also. I also installed a 270 ohm resistor inside the can just touching the glass plate covering the lens. When the camera is energized this resistor heats the glass to prevent due from condensing on the front. This resistor might need to be adjusted depending on the expected humidity. Aluminum flashing was added between the camera/lights and the bat boxes to prevent predators from climbing the pole. This complete system is shown at the end.
 
 
 ![Control_Box](https://github.com/user-attachments/assets/5540fdf6-178d-46ab-bdf3-3d53855352d5)
+
+The waterproof control box is positioned for easy access and attached with deck screws through holes drilled in the back. The cover requires a key to open the box so it is very secure. The control parts are described later.
+
 ![Battery_Box](https://github.com/user-attachments/assets/28f9f676-1fb6-489f-b9f6-a732d506f6c2)
+
+The waterproof battery box is mounted to the pole using a two foot threaded rod bent into a U shape. The box has two holes in the back where the rod is inserted for mounting nuts and washers. The box is stainless steel with locks so that it is also very secure. A small lead-acid car battery is the preferred storage.
+
 ![controlBox](https://github.com/user-attachments/assets/316b12f6-63d5-432a-b242-b2bbec118657)
+
+The control box contains the switch plate, compute stack, battery charger and uSD drive. Everything except the uSD drive are mounted on a backing board which is attached to bolts welded to the back of the box. The three switches provide isolation for solar panel, battery and IR lights. Instead of a switch plate these switches could be mounted on the backing board. The compute stack is mounted to the backing board just below the switch plate. Under that is the Solar Charge Controller mounted to the backing plate. The solar charge controller is wired to the Solar Panel switch and the battery switch. Warning: The solar panel switch should never be on unless the battery switch is on.  The uSD drive is shown mounted on the left side of the control box.
+
 ![computer](https://github.com/user-attachments/assets/5c674bc5-12a7-4e5e-957c-bef66737985e)
+
+The compute stack starts with a Raspberry PI 4b computer mounted to the backing board. Then the fan module (or hat) is mounted to the  Raspberry PI and the WittyPi power controller is mounted on the fan module. This version also showes a white control
+
 ![CPU_plain](https://github.com/user-attachments/assets/9a96e90c-2cf9-41c0-b2b4-61b1e6dbf2fe)
 
 ![MobiBatCam_Summer](https://github.com/user-attachments/assets/891f6441-fb02-429c-a6f9-baf1c4d92ded)
