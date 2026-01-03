@@ -44,6 +44,27 @@ This is a picture of another version of MotiBatCam only to show the 40 pin heade
 
 This is a picture of the entire system operating in the Summer of 2025
 
+2.0 Parts List (Approximate Cost)
+
+Camera - ELP-USBGS5MP01-V100, Global Shutter IR (Amazon)  		        $167.00
+Waterproof capsule from SVPRO USB camera	(Amazon) 			40.00
+IR Light 940nm UQISOVI     (Amazon) 26.00 x 2					52.00
+Computer - Raspberry Pi 4B - 2GByte (Amazon)  					63.00
+Smart Cooling Fan - 	SeenGreat PWM 	   					33.00
+Power Manager, Real Time Clock - WittyPi 4,  	UUGear			        58.00
+USB SD drive - various								10.00
+Solar Collector 100 Watts	(Amazon)					160.00
+Solar Panel Mount, Regony      Home Depot 					30.00
+Battery,  lead acid								150.00
+Solar Battery controller, LiTime 20 Amp PWM   Amazon				43.00
+Secure System Enclosure, Steel, Vevor.com					53.00
+Marine plywood platform 							100.00
+Hardware, electrical wire,							150.00
+Tax, Shipping 									100.00
+Total										$1209.00
+
+The camera used for the first installation and shown in the pictures is the ELP-USBFHD06H-DL36 listed as SVPRO. It is run in low-res mode to improve the frame rate in low light. The IR lights did not provide enough light to run the camera at the prescribed 30 fps so the camera drops back to about 17 fps during darkness. This waterproof version is 40.00 USD on Amazon and using the public domain ThruTracker software bats were tracked successfully. The ELP-USBGS5MP01-V100 has a global shutter and always runs at 30 fps even at higher resolutions. The disadvantage is that it must be installed in the SVPRO waterproof capsule listed above after it's camera is removed.
+
 2.0 Software
 
 The complete software can be cloned directly from this site to the Raspberry PI. 
