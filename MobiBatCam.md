@@ -75,7 +75,10 @@ The camera used for the first installation and shown in the pictures is the ELP-
 3.4 Install the software sudo sh install.sh
 3.5 cd to the wittypi directory and type ./wittyPi.sh which runs the handler.
 3.6 Select 1 followed by 2 followed by 3  followed by 13 that will set up the onboard clock
-3.7 The uSD drive will not mount properly but it can be accessed directly from the /mnt/usb1 directory.
-3.8 Regardless, the system cannot write to that uSD until the /etc/fstab file has been updated to the installed drive. The fstab cloned from here has the ID for my uSD drive and for yours. Edit this downloaded fstab for your drive and replace the /etc/fstab.
-
-
+3.7 The MobiBatCam system cannot write to that uSD until the /etc/fstab file has been updated to the installed drive. Use the one below that fit and replace larry with your user ID:
+df -h   locate the efile system name
+sudo nano /etc/fstab
+/dev/sdb1 /mnt/usb1 exfat defaults,noatime,nofail,uid=larry,gid=larry,umask=077    
+/dev/sda1 /mnt/usb1 exfat defaults,noatime,nofail,uid=larry,gid=larry,umask=077 
+3.8 cd to  raspberry-pi-opencv/twoCore and compile fpsA.cpp using 
+g++ fpsA.cpp -o fpsA `pkg-config --cflags --libs opencv4`  -lwiringPi
