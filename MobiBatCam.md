@@ -67,18 +67,53 @@ The camera used for the first installation and shown in the pictures is the ELP-
 
 3. Software
 
-3.1 The complete software can be cloned directly from this site to the Raspberry PI. 
-3.2 Before booting install a uSD drive with a formatted card. **** THIS IS IMPORTANT   *******
-3.3 Attach 12 v power to the WittyPi, plug in monitor/keyboard/mouse and press the start switch on the side of the WittyPi. This switch should always be used to safely power the Raspberry PI up and down. Connect to WiFi.
-3.4 Open a terminal and type ./kl   followed by ./kl followed by sudo killall fpsA   which may not be required but will be on subsequent boots.
-3.5 Download the latest software wget https://www.uugear.com/repo/WittyPi4/install.sh 
-3.4 Install the software sudo sh install.sh
-3.5 cd to the wittypi directory and type ./wittyPi.sh which runs the handler.
-3.6 Select 1 followed by 2 followed by 3  followed by 13 that will set up the onboard clock
-3.7 The MobiBatCam system cannot write to that uSD until the /etc/fstab file has been updated to the installed drive. Use the one below that fit and replace larry with your user ID:
-df -h   locate the efile system name
-sudo nano /etc/fstab
-/dev/sdb1 /mnt/usb1 exfat defaults,noatime,nofail,uid=larry,gid=larry,umask=077    
-/dev/sda1 /mnt/usb1 exfat defaults,noatime,nofail,uid=larry,gid=larry,umask=077 
-3.8 cd to  raspberry-pi-opencv/twoCore and compile fpsA.cpp using 
+3.1 Before booting install a usb uSD drive with a 128 GB or larger exFAT formatted card. **** THIS IS IMPORTANT   *******
+3.2 Plug in a usb camera
+3.3 Attach 12 v power to the WittyPi, plug in monitor/keyboard/mouse and press the start switch on the side of the WittyPi. 
+    This switch should always be used to safely power the Raspberry PI up and down. DO NOT power the Raspberry PI directly. Connect to WiFi.
+3.4 MobiBatCam requires the bullseye OS.  Type cat /etc/os-release to confirm that. A later OS may require some fixes.
+3.5 If the clock is not correct  type   sudo timedatectl set-ntp true
+3.6 Download the 4 zip files from here and unzip them to your Raspberry Pi home directory. 
+3.7 Download the latest software wget https://www.uugear.com/repo/WittyPi4/install.sh 
+3.8 Install the software sudo sh install.sh
+3.9 cd to the wittypi directory and type ./wittyPi.sh which runs the handler.
+3.10 Select 1 followed by 2 followed by 3  followed by 13 that will set up the onboard clock
+3.11 The MobiBatCam system cannot write to that uSD until the /etc/fstab file has been updated to the installed drive. 
+    Use the one below that fits and replace larry with your UID: and GID:
+    df -h   locate the efile system name
+    sudo nano /etc/fstab
+    /dev/sdb1 /mnt/usb1 exfat defaults,noatime,nofail,uid=larry,gid=larry,umask=077    
+    /dev/sda1 /mnt/usb1 exfat defaults,noatime,nofail,uid=larry,gid=larry,umask=077 
+3.12 In the Raspberry pi configuration performance menu select Overlay File System and switch on Boot Partition (prevents writing to the Boot).
+3.13 In the Interface menu select on SSH, SPI, I2C, Serial Port and Serial Console. sudo reboot
+3.14 Open a terminal and type ./kl   followed by ./kl followed by sudo killall fpsA  ***  This is required on all manual boots. ***
+3.15 If the cooling fan is not running low speed (barely hear it) then restart it: 
+    SG-FAN-HAT  installation: 
+    https://seengreat.com/wiki/127/sg-fan-hat-b
+    cd  /home/larry/lg-master/democodes/raspberry_pi/c
+    make
+    /home/larry/lg-master/democodes/raspberry_pi/c/main & 
+
+4.0 Testing
+
+MotiBatCam and the recorder program fpsA.cpp is set up to run the entire 2025 bat season. To do an end to end test the following changes will schedule and record 3 videos and their associated status files.
+***************************************************************
+FULL QUICK TEST   MobiBatCam Using a test beginTimes.txt instead of riseSet2025epoch.txt 
+Open terminal cd raspberry-pi-opencv\twoCore
+sudo nano fpsA.cpp  change duration 7200 to 60, Save and exit
 g++ fpsA.cpp -o fpsA `pkg-config --cflags --libs opencv4`  -lwiringPi
+Open terminal  cd wittypi
+sudo cp runsettingsTest.txt runsettings.txt 
+echo 1 > runNumber.txt
+p0Run   builds a beginTimes.txt  based on runSettings.txt and runNumber.txt, 
+WMCCrun will shut down, restart, record 60 seconds and repeat 2 more times
+
+RETURN TO NORMAL SETUP
+Open terminal, cd raspberry-pi-opencv\twoCore
+sudo nano fpsA.cpp  change duration 60 to 7200, Save and exit
+g++ fpsA.cpp -o fpsA `pkg-config --cflags --libs opencv4`  -lwiringPi
+Open terminal  cd wittypi
+sudo cp runsettingsBku.txt runsettings.txt 
+echo 1 > runNumber.txt
+********************************************************************* 
+
